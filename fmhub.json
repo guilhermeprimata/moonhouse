@@ -6,5 +6,7 @@
     "groovebox"
   ],
   "play": "https://audiotech.projetoprimata.com/moonhouse/",
-  "verify": "hub-ce913041"
+  "verify": "hub-ce913041",
+  "image": "docs/card.png",
+  "color": "#FFB020"
 }
